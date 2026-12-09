@@ -14,10 +14,10 @@ Source code is published for inspection and non-commercial evaluation in **[adit
 - **Windows (64-bit Installer)**: [AiraPay-Admin_1.0.18_x64-setup.exe](https://github.com/aditya0w0/airapay-releases/releases/download/v1.0.18/AiraPay-Admin_1.0.18_x64-setup.exe)
 - **All Desktop Release Files**: [v1.0.18 Release Page](https://github.com/aditya0w0/airapay-releases/releases/tag/v1.0.18)
 
-### AiraPay Employee Mobile (`android-v1.0.0`)
-- **Android APK (Native QR, Biometrics, Anti-Mock GPS & Wi-Fi BSSID Fallback)**: [AiraPay-Employee-v1.0.0.apk](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.0/AiraPay-Employee-v1.0.0.apk)
-- **SHA-256 Checksum**: [AiraPay-Employee-v1.0.0.apk.sha256](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.0/AiraPay-Employee-v1.0.0.apk.sha256)
-- **Android Release Page**: [android-v1.0.0 Release Page](https://github.com/aditya0w0/airapay-releases/releases/tag/android-v1.0.0)
+### AiraPay Employee Mobile (`android-v1.0.1`)
+- **Android APK (Native QR, Biometrics, Anti-Mock GPS & Wi-Fi BSSID Fallback)**: [AiraPay-Employee-v1.0.1.apk](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.1/AiraPay-Employee-v1.0.1.apk)
+- **SHA-256 Checksum**: [AiraPay-Employee-v1.0.1.apk.sha256](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.1/AiraPay-Employee-v1.0.1.apk.sha256)
+- **Android Release Page**: [android-v1.0.1 Release Page](https://github.com/aditya0w0/airapay-releases/releases/tag/android-v1.0.1)
 
 ---
 
