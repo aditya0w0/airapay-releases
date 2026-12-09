@@ -8,16 +8,16 @@ Source code is published for inspection and non-commercial evaluation in **[adit
 
 ## Latest Downloads
 
-### AiraPay Admin Desktop (`v1.0.18`)
-- **macOS (Apple Silicon — M1/M2/M3/M4)**: [AiraPay-Admin_1.0.18_aarch64.dmg](https://github.com/aditya0w0/airapay-releases/releases/download/v1.0.18/AiraPay-Admin_1.0.18_aarch64.dmg)
-- **macOS (Intel x64)**: [AiraPay-Admin_1.0.18_x64.dmg](https://github.com/aditya0w0/airapay-releases/releases/download/v1.0.18/AiraPay-Admin_1.0.18_x64.dmg)
-- **Windows (64-bit Installer)**: [AiraPay-Admin_1.0.18_x64-setup.exe](https://github.com/aditya0w0/airapay-releases/releases/download/v1.0.18/AiraPay-Admin_1.0.18_x64-setup.exe)
-- **All Desktop Release Files**: [v1.0.18 Release Page](https://github.com/aditya0w0/airapay-releases/releases/tag/v1.0.18)
+### AiraPay Admin Desktop (`v1.0.19`)
+- **macOS (Apple Silicon — M1/M2/M3/M4)**: [AiraPay-Admin_1.0.19_aarch64.dmg](https://github.com/aditya0w0/airapay-releases/releases/download/v1.0.19/AiraPay-Admin_1.0.19_aarch64.dmg)
+- **macOS (Intel x64)**: [AiraPay-Admin_1.0.19_x64.dmg](https://github.com/aditya0w0/airapay-releases/releases/download/v1.0.19/AiraPay-Admin_1.0.19_x64.dmg)
+- **Windows (64-bit Installer)**: [AiraPay-Admin_1.0.19_x64-setup.exe](https://github.com/aditya0w0/airapay-releases/releases/download/v1.0.19/AiraPay-Admin_1.0.19_x64-setup.exe)
+- **All Desktop Release Files**: [v1.0.19 Release Page](https://github.com/aditya0w0/airapay-releases/releases/tag/v1.0.19)
 
-### AiraPay Employee Mobile (`android-v1.0.2`)
-- **Android APK (Native QR, Biometrics, Anti-Mock GPS & Wi-Fi BSSID Fallback)**: [AiraPay-Employee-v1.0.2.apk](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.2/AiraPay-Employee-v1.0.2.apk)
-- **SHA-256 Checksum**: [AiraPay-Employee-v1.0.2.apk.sha256](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.2/AiraPay-Employee-v1.0.2.apk.sha256)
-- **Android Release Page**: [android-v1.0.2 Release Page](https://github.com/aditya0w0/airapay-releases/releases/tag/android-v1.0.2)
+### AiraPay Employee Mobile (`android-v1.0.3`)
+- **Android APK (Native QR, Biometrics, Anti-Mock GPS & Wi-Fi BSSID Fallback)**: [AiraPay-Employee-v1.0.3.apk](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.3/AiraPay-Employee-v1.0.3.apk)
+- **SHA-256 Checksum**: [AiraPay-Employee-v1.0.3.apk.sha256](https://github.com/aditya0w0/airapay-releases/releases/download/android-v1.0.3/AiraPay-Employee-v1.0.3.apk.sha256)
+- **Android Release Page**: [android-v1.0.3 Release Page](https://github.com/aditya0w0/airapay-releases/releases/tag/android-v1.0.3)
 
 ---
 
